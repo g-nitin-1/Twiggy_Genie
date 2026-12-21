@@ -1,0 +1,12 @@
+# Local notes
+problem_statement.md
+5_day_plan.md
+
+# Secrets
+.env*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
