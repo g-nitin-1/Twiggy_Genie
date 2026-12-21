@@ -2,9 +2,10 @@
 problem_statement.md
 5_day_plan.md
 
-# Secrets
+# Secrets and local settings
 .env*
 !.env.example
+.neon
 
 # Python
 .venv/
